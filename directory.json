@@ -714,5 +714,110 @@
       "source_page": "https://www.middlestatecoffee.com/"
     },
     "slug": "middle-state-coffee"
+  },
+  {
+    "name": "Nanobliss",
+    "category": "Musicians & Bands",
+    "website": "https://www.nanobliss.band/",
+    "email": "booking@nanobliss.band",
+    "story": "Formed in Denver, Nanobliss draws on the alternative rock of the 1990s. The group combines textured guitar sounds with driving rhythms, atmospheric passages and melodic songwriting, balancing heavy riffs with quieter sonic spaces. The band's website offers its music and a booking contact.",
+    "about": "https://www.nanobliss.band/",
+    "contact": "https://www.nanobliss.band/",
+    "mkt": null,
+    "location": "Denver, Colorado",
+    "slug": "nanobliss"
+  },
+  {
+    "name": "West of Fennario",
+    "category": "Musicians & Bands",
+    "website": "https://westoffennario.com/",
+    "email": "booking@westoffennario.com",
+    "story": "Denver jam band West of Fennario blends the blues-influenced vocals of Sophie West with Jon Fain's neo-soul guitar approach. Their originals combine structured songs with live improvisation. They debuted with a single in 2025 and have performed at Colorado music venues and community festivals.",
+    "about": "https://westoffennario.com/epk",
+    "contact": "https://westoffennario.com/epk",
+    "mkt": null,
+    "location": "Denver, Colorado",
+    "photo": {
+      "path": "assets/businesses/west-of-fennario-photo.webp",
+      "url": "https://img1.wsimg.com/isteam/ip/5d01e6bc-ba96-427f-972f-feb3ff5b56a9/WOFLivePressPhoto.jpeg/:/rs=w:600,cg:true,m",
+      "source_page": "https://westoffennario.com/",
+      "width": 600,
+      "height": 400
+    },
+    "slug": "west-of-fennario"
+  },
+  {
+    "name": "SOLAR",
+    "category": "Musicians & Bands",
+    "website": "https://www.solartheband.com/",
+    "email": "contact@solartheband.com",
+    "story": "SOLAR emerged from Denver's alternative rock scene in the mid-2000s, playing its first show at the Little Bear Saloon in Evergreen in 2004. The band combines rock and pop influences with layered electric guitars, keyboards, bass and vocals. Its performances have taken it to Colorado festivals, venues and private events.",
+    "about": "https://www.solartheband.com/",
+    "contact": "https://www.solartheband.com/",
+    "mkt": null,
+    "location": "Denver, Colorado",
+    "slug": "solar"
+  },
+  {
+    "name": "Dragondeer",
+    "category": "Musicians & Bands",
+    "website": "https://www.dragondeer.com/",
+    "email": "info@dragondeer.com",
+    "story": "Denver-based Dragondeer brings psychedelic textures and improvisation to music rooted in blues and soul. The group's sound has attracted listeners at both independent clubs and roots music events. Its electronic press kit documents performances in Colorado and beyond.",
+    "about": "https://www.dragondeer.com/epk",
+    "contact": "https://www.dragondeer.com/epk",
+    "mkt": null,
+    "location": "Denver, Colorado",
+    "logo": {
+      "path": "assets/businesses/dragondeer-logo.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/535d970ce4b055c269bfe023/1560359846587-A0UVGGAPH9YC1XJXQCVK/DragondeerLogo_Black.jpg?format=1500w",
+      "source_page": "https://www.dragondeer.com/",
+      "width": 540,
+      "height": 528
+    },
+    "photo": {
+      "path": "assets/businesses/dragondeer-photo.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/535d970ce4b055c269bfe023/1477361940922-YZS3FBZTUF5GE9DJAS7U/image-asset.jpeg",
+      "source_page": "https://www.dragondeer.com/epk",
+      "width": 1100,
+      "height": 714
+    },
+    "slug": "dragondeer"
+  },
+  {
+    "name": "Abstract Studio Denver – Lawrence Michael Fagen",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.abstractstudiodenver.com/",
+    "email": "artworks260@gmail.com",
+    "story": "After more than fifty years in accounting, Lawrence Michael Fagen took up painting in his seventies. Based in Denver and also working in Steamboat Springs, he draws inspiration from Clyfford Still and explores abstract, playful and spiritual subjects using color, pattern and expressive marks.",
+    "about": "https://www.abstractstudiodenver.com/about",
+    "contact": "https://www.abstractstudiodenver.com/about",
+    "mkt": null,
+    "location": "Denver, Colorado",
+    "slug": "abstract-studio-denver-lawrence-michael-fagen"
+  },
+  {
+    "name": "Kate Woestemeyer Hulburd",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://katehulburd.com/",
+    "email": "KLHulburd@gmail.com",
+    "story": "Kate grew up in Houston and has called Denver home since 2009. She began oil painting while studying art in France, then continued learning from Colorado artists and attending painting workshops. Her work reflects her travels and outdoor experiences throughout the American West, alongside an interest in decorative painting and interiors.",
+    "about": "https://katehulburd.com/about",
+    "contact": "https://katehulburd.com/about",
+    "mkt": null,
+    "location": "Denver, Colorado",
+    "slug": "kate-woestemeyer-hulburd"
+  },
+  {
+    "name": "Kelly Frappier Larson Art",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.kellyfrappierlarson.com/",
+    "email": "Kelly@kellyfrappierlarson.com",
+    "story": "Kelly originally studied fashion design and knitwear before moving from Rhode Island to the Rocky Mountain region in 2016. Her Denver-based oil painting practice brings together outdoor exploration and fine art, translating her hikes and experiences in Western landscapes into original paintings and commissioned pieces.",
+    "about": "https://www.kellyfrappierlarson.com/about",
+    "contact": "https://www.kellyfrappierlarson.com/",
+    "mkt": null,
+    "location": "Denver, Colorado",
+    "slug": "kelly-frappier-larson-art"
   }
 ]
