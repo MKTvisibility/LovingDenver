@@ -1,0 +1,327 @@
+[
+  {
+    "name": "Elitch Gardens Theme & Water Park",
+    "category": "Things to Do",
+    "website": "https://elitchgardens.com/",
+    "email": "info@elitchgardens.com",
+    "story": "Elitch Gardens is one of Denver’s classic family attractions, with rides and a water park near downtown. Its roots in the city stretch back to 1890. Today it combines amusement rides, entertainment and water attractions in one destination.",
+    "about": "https://elitchgardens.com/",
+    "contact": "https://elitchgardens.com/contact/",
+    "mkt": "profile-elitch-gardens-theme-water-park.html",
+    "location": "Denver",
+    "logo": {
+      "path": "assets/businesses/elitch-gardens-theme-water-park-logo.webp",
+      "url": "https://elitchgardens.com/wp-content/uploads/2022/01/logo.png",
+      "width": 241,
+      "height": 207,
+      "source_page": "https://elitchgardens.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/elitch-gardens-theme-water-park-photo.webp",
+      "url": "https://elitchgardens.com/wp-content/uploads/2024/12/group-by-waterfall.jpg",
+      "width": 1000,
+      "height": 838,
+      "source_page": "https://elitchgardens.com/"
+    },
+    "slug": "elitch-gardens-theme-water-park"
+  },
+  {
+    "name": "Lakeside Amusement Park",
+    "category": "Things to Do",
+    "website": "https://www.lakesideamusementpark.com/",
+    "email": "website@lakesideamusementpark.com",
+    "story": "This historic amusement park just northwest of Denver offers traditional rides and family outings. Its distinctive vintage attractions include the Cyclone roller coaster and a miniature train. It is included here as a nearby Denver-area destination.",
+    "about": "https://www.lakesideamusementpark.com/",
+    "contact": "https://www.lakesideamusementpark.com/Contact.html",
+    "mkt": "profile-lakeside-amusement-park.html",
+    "location": "Lakeside • Denver area",
+    "photo": {
+      "path": "assets/businesses/lakeside-amusement-park-photo.webp",
+      "url": "https://www.lakesideamusementpark.com/assets/images/acrosslake-854x332.jpg",
+      "width": 854,
+      "height": 332,
+      "source_page": "https://www.lakesideamusementpark.com/"
+    },
+    "slug": "lakeside-amusement-park"
+  },
+  {
+    "name": "West Side Books & Curios",
+    "category": "Books & Games",
+    "website": "https://westsidebooks.com/",
+    "email": "info@westsidebooks.com",
+    "story": "In the Highlands neighborhood, West Side Books has been serving readers since 1997. The independent bookshop helps people find new reads through personal recommendations and a selection that reflects its neighborhood. It also offers ways to purchase audiobooks and books through independent bookselling platforms.",
+    "about": "https://westsidebooks.com/about-us",
+    "contact": "https://westsidebooks.com/contact-us",
+    "mkt": null,
+    "location": "Highlands",
+    "slug": "west-side-books-curios"
+  },
+  {
+    "name": "The Bookies Bookstore",
+    "category": "Books & Games",
+    "website": "https://thebookies.com/",
+    "email": "info@thebookies.com",
+    "story": "Sue Lubeck started The Bookies in 1971 with a vision of making books exciting for Denver’s children. Its roots in education and young readers have grown into a community bookstore for all ages. The shop moved to its South Holly Street home in 2024, continuing the work of helping readers discover their next favorite book.",
+    "about": "https://thebookies.com/about-us/from-basement-to-bookstore",
+    "contact": "https://thebookies.com/contact-hours",
+    "mkt": null,
+    "location": "South Holly Street",
+    "slug": "the-bookies-bookstore"
+  },
+  {
+    "name": "I Heart Denver Store",
+    "category": "Shopping & Gifts",
+    "website": "https://iheartdenverstore.com/",
+    "email": "contact@iheartdenver.info",
+    "story": "Designer Samuel Schimek started I Heart Denver in 2011 to test whether a small downtown shop could give Colorado creatives a sustainable way to sell their work. The store now brings together goods from Colorado artists, designers and creative businesses, offering a direct way for visitors to support local creativity.",
+    "about": "https://iheartdenverstore.com/about",
+    "contact": "https://iheartdenverstore.com/contact",
+    "mkt": null,
+    "location": "Downtown Denver",
+    "logo": {
+      "path": "assets/businesses/i-heart-denver-store-logo.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/5a4985ae32601ea2c08a7817/1514936026752-ELQT5JMIR8HDDBW001WP/IHD_transparentLong_logo.png",
+      "width": 1192,
+      "height": 140,
+      "source_page": "https://iheartdenverstore.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/i-heart-denver-store-photo.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/5a4985ae32601ea2c08a7817/1684605699638-GGSH47IO04Q84LDZHKNI/image-asset.jpeg",
+      "width": 1440,
+      "height": 1440,
+      "source_page": "https://iheartdenverstore.com/"
+    },
+    "slug": "i-heart-denver-store"
+  },
+  {
+    "name": "Abstract",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.abstractdenver.com/",
+    "email": "hello@abstractdenver.com",
+    "story": "Abstract connects Denver’s art and streetwear scenes through clothing, original artwork, accessories and creative collaborations. Its Denver locations include the Santa Fe arts district and Dairy Block, where visitors can discover designs shaped by local artists and culture.",
+    "about": "https://www.abstractdenver.com/",
+    "contact": "https://www.abstractdenver.com/",
+    "mkt": null,
+    "location": "Santa Fe Arts District & Dairy Block",
+    "slug": "abstract"
+  },
+  {
+    "name": "Deiter’s Chocolates",
+    "category": "Food & Drink",
+    "website": "https://deiterschocolates.com/",
+    "email": "liza@deiterschocolates.com",
+    "story": "A chocolate shop has served the University of Denver neighborhood at this location for decades. When the owner of Dietrich’s Chocolates retired, a new team bought the business, renovated the shop and developed Deiter’s, combining familiar favorites with new ideas. Handmade truffles and small-batch chocolates remain at the center of its work.",
+    "about": "https://deiterschocolates.com/pages/about-us",
+    "contact": "https://deiterschocolates.com/pages/about-us",
+    "mkt": null,
+    "location": "University of Denver neighborhood",
+    "logo": {
+      "path": "assets/businesses/deiters-chocolates-logo.webp",
+      "url": "https://deiterschocolates.com/cdn/shop/files/DC_FULL_Blue-Teal.webp?v=1729631446&width=600",
+      "width": 500,
+      "height": 284,
+      "source_page": "https://deiterschocolates.com/"
+    },
+    "slug": "deiters-chocolates"
+  },
+  {
+    "name": "Cultura Craft Chocolate",
+    "category": "Food & Drink",
+    "website": "https://www.culturachocolate.com/",
+    "email": "info@culturachocolate.com",
+    "story": "Denver native Damaris Ronkanen began Cultura in 2016 as a way to explore and honor Mexican heritage through bean-to-bar chocolate. She opened a community café in Westwood in 2020. When the pandemic exposed gaps in local business support, she also founded Hecho en Westwood, helping connect entrepreneurs and preserve the neighborhood’s cultural identity.",
+    "about": "https://www.culturachocolate.com/our-story.html",
+    "contact": "https://www.culturachocolate.com/",
+    "mkt": null,
+    "location": "Westwood",
+    "logo": {
+      "path": "assets/businesses/cultura-craft-chocolate-logo.webp",
+      "url": "https://www.culturachocolate.com/uploads/9/9/4/9/9949864/cultura-logo_orig.png",
+      "width": 792,
+      "height": 548,
+      "source_page": "https://www.culturachocolate.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/cultura-craft-chocolate-photo.webp",
+      "url": "https://www.culturachocolate.com/uploads/9/9/4/9/9949864/ccc-11-17-18-21_1.jpg",
+      "width": 800,
+      "height": 530,
+      "source_page": "https://www.culturachocolate.com/"
+    },
+    "slug": "cultura-craft-chocolate"
+  },
+  {
+    "name": "Queen City Collective Coffee",
+    "category": "Food & Drink",
+    "website": "https://queencitycollectivecoffee.com/",
+    "email": "info@queencityroasting.com",
+    "story": "Brothers Scott, Luke and Eric Byington founded Queen City around the idea that every cup links the grower to the person drinking it. They focus on direct relationships with coffee producers and sharing those connections through roasting and cafés in Denver.",
+    "about": "https://queencitycollectivecoffee.com/pages/about",
+    "contact": "https://queencitycollectivecoffee.com/pages/contact",
+    "mkt": null,
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/queen-city-collective-coffee-logo.svg",
+      "url": "https://queencitycollectivecoffee.com/cdn/shop/t/191/assets/qc-logo.svg?v=144224808228030822021797972629",
+      "width": 0,
+      "height": 0,
+      "source_page": "https://queencitycollectivecoffee.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/queen-city-collective-coffee-photo.webp",
+      "url": "https://queencitycollectivecoffee.com/cdn/shop/files/QC-October-93-Web.jpg?v=1608104957",
+      "width": 1000,
+      "height": 667,
+      "source_page": "https://queencitycollectivecoffee.com/"
+    },
+    "slug": "queen-city-collective-coffee"
+  },
+  {
+    "name": "Denver Plant Club",
+    "category": "Home & Garden",
+    "website": "https://www.denverplantclub.com/",
+    "email": "hello@denverplantclub.com",
+    "story": "Founder Patrick Gonzales built a plant-focused shop on South Broadway that welcomes both new plant owners and collectors. Denver Plant Club carries houseplants, containers and care supplies, and offers workshops and practical support to help people learn how to care for their plants.",
+    "about": "https://www.denverplantclub.com/about",
+    "contact": "https://www.denverplantclub.com/contact",
+    "mkt": null,
+    "location": "South Broadway",
+    "logo": {
+      "path": "assets/businesses/denver-plant-club-logo.webp",
+      "url": "https://static.wixstatic.com/media/ed8f78_85b4143034ae4d3e9eb7cd7684c5c7d0~mv2.png/v1/fill/w_160,h_91,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Primary%20Logo%20(Denver%20Plant%20Club).png",
+      "width": 160,
+      "height": 91,
+      "source_page": "https://www.denverplantclub.com/"
+    },
+    "slug": "denver-plant-club"
+  },
+  {
+    "name": "Overgrown Home",
+    "category": "Home & Garden",
+    "website": "https://overgrownhome.com/",
+    "email": "hello@overgrownhome.com",
+    "story": "Overgrown Home is a Northwest Denver plant shop offering a mix of everyday houseplants, unusual varieties and gardening supplies. Its selection gives people a place to explore different plants and find the materials needed to keep them growing at home.",
+    "about": "https://overgrownhome.com/",
+    "contact": "https://overgrownhome.com/contact-us/",
+    "mkt": null,
+    "location": "Northwest Denver",
+    "photo": {
+      "path": "assets/businesses/overgrown-home-photo.webp",
+      "url": "https://overgrownhome.nyc3.cdn.digitaloceanspaces.com/static/img/home/hero-600x400.7cd3416438c4.jpg",
+      "width": 600,
+      "height": 400,
+      "source_page": "https://overgrownhome.com/"
+    },
+    "slug": "overgrown-home"
+  },
+  {
+    "name": "Green Lady Gardens",
+    "category": "Home & Garden",
+    "website": "https://www.greenladygardens.com/",
+    "email": "tyler@greenladygardens.com",
+    "story": "Green Lady Gardens combines houseplants, pottery and Mexican-inspired décor in Denver’s Santa Fe arts district. Its approach emphasizes helping customers find plants that fit their homes while supporting culturally conscious sourcing and local and fair-trade makers.",
+    "about": "https://www.greenladygardens.com/",
+    "contact": "https://www.greenladygardens.com/",
+    "mkt": null,
+    "location": "Santa Fe Arts District",
+    "logo": {
+      "path": "assets/businesses/green-lady-gardens-logo.webp",
+      "url": "https://static.wixstatic.com/media/d33d39_56e17804413f472c95ef871155ec835a~mv2.png/v1/fill/w_204,h_76,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/GLG%20Logo%20Text%20TM.png",
+      "width": 204,
+      "height": 76,
+      "source_page": "https://www.greenladygardens.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/green-lady-gardens-photo.webp",
+      "url": "https://static.wixstatic.com/media/d33d39_dd1cbae9f69e4408950b8b3f237504c1~mv2.jpg/v1/fill/w_1080,h_1080,al_c/d33d39_dd1cbae9f69e4408950b8b3f237504c1~mv2.jpg",
+      "width": 1080,
+      "height": 1080,
+      "source_page": "https://www.greenladygardens.com/"
+    },
+    "slug": "green-lady-gardens"
+  },
+  {
+    "name": "TigerLily Goods",
+    "category": "Home & Garden",
+    "website": "https://www.tigerlilygoods.com/",
+    "email": "neicy@tigerlilygoods.com",
+    "story": "TigerLily Goods brings houseplants and people together through a Denver shop built around a sense of community. Its team encourages customers to discover greenery, learn about plant care and share their interest in growing things.",
+    "about": "https://www.tigerlilygoods.com/ourstory",
+    "contact": "https://www.tigerlilygoods.com/contact",
+    "mkt": null,
+    "location": null,
+    "photo": {
+      "path": "assets/businesses/tigerlily-goods-photo.webp",
+      "url": "https://images.squarespace-cdn.com/content/66da41742087e82c04b9318d/1725579658416-JXVF8T86H73LBJC8T00K/IMG_4881.jpg?format=1500w&content-type=image%2Fjpeg",
+      "width": 1500,
+      "height": 771,
+      "source_page": "https://www.tigerlilygoods.com/"
+    },
+    "slug": "tigerlily-goods"
+  },
+  {
+    "name": "Venus Ceramics Studio and Gallery",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.venusceramic.com/",
+    "email": "venusceramicsstudioandgallery@gmail.com",
+    "story": "Artist and educator Andrea “Annie” Graziano established Venus Ceramics as a welcoming place to learn and work with clay. The studio and gallery combine creative practice, craftsmanship and opportunities to connect with people interested in ceramic art.",
+    "about": "https://www.venusceramic.com/about",
+    "contact": "https://www.venusceramic.com/about",
+    "mkt": null,
+    "location": null,
+    "slug": "venus-ceramics-studio-and-gallery"
+  },
+  {
+    "name": "Rebel Bread",
+    "category": "Food & Drink",
+    "website": "https://rebelbreadco.com/",
+    "email": "accounts@rebelbreadco.com",
+    "story": "Rebel Bread is a Denver community bakery and bread school. Its work brings bread-making into the local food community through bakery offerings, learning experiences and catering. Customers can explore its breads and classes through its own website.",
+    "about": "https://rebelbreadco.com/",
+    "contact": "https://rebelbreadco.com/catering",
+    "mkt": null,
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/rebel-bread-logo.webp",
+      "url": "https://images.squarespace-cdn.com/content/5a086cb590bcce4bd54f511c/1583292233140-LMSO9IBF7XWT64146VRW/Rebel+Bread+Logo_Text+Square_Tabasco.png?content-type=image%2Fpng",
+      "width": 800,
+      "height": 800,
+      "source_page": "https://rebelbreadco.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/rebel-bread-photo.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/5a086cb590bcce4bd54f511c/719cb0af-0d2c-49e9-8501-eb7c95c6183c/Rebel+Bread+Cafe+-+photo+credit+Amanda+Proudfit+-34.jpg",
+      "width": 2500,
+      "height": 1668,
+      "source_page": "https://rebelbreadco.com/"
+    },
+    "slug": "rebel-bread"
+  },
+  {
+    "name": "The Plant Room",
+    "category": "Home & Garden",
+    "website": "https://www.theplantroomdenver.com/",
+    "email": "helloplantroom@gmail.com",
+    "story": "The Plant Room gives Denver plant lovers a local place to explore houseplants and find help choosing greenery. Its West 38th Avenue location serves people looking for a little more nature in their homes and the supplies that support healthy plants.",
+    "about": "https://www.theplantroomdenver.com/",
+    "contact": "https://www.theplantroomdenver.com/contact-us/",
+    "mkt": null,
+    "location": "West 38th Avenue",
+    "logo": {
+      "path": "assets/businesses/the-plant-room-logo.webp",
+      "url": "https://websites-user-assets.cdn.spoton.com/static/favicons/AEDN7ZCSTZuTQ8ykN3RI_plant-room-logo.png",
+      "width": 350,
+      "height": 348,
+      "source_page": "https://www.theplantroomdenver.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/the-plant-room-photo.webp",
+      "url": "https://spoton-prod-websites-user-assets.s3.amazonaws.com/static/uploads/zT3hhg3SYcuQqKGVt89A_slider-1.jpg",
+      "width": 2000,
+      "height": 1500,
+      "source_page": "https://www.theplantroomdenver.com/"
+    },
+    "slug": "the-plant-room"
+  }
+]
