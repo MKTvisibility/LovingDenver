@@ -323,5 +323,396 @@
       "source_page": "https://www.theplantroomdenver.com/"
     },
     "slug": "the-plant-room"
+  },
+  {
+    "name": "Toycrafting",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://toycrafting.com/",
+    "email": "info@toycrafting.com",
+    "story": "Two brothers who grew up in Denver rediscovered their enthusiasm for toys through building and customizing them. Their RiNo shop grew from a desire to help others explore this creative hobby. They make their own toy art, carry pieces by independent designers and invite visitors to learn techniques such as 3D printing.",
+    "about": "https://toycrafting.com/",
+    "contact": "https://toycrafting.com/",
+    "mkt": null,
+    "location": "3295 Blake Street, Unit 101, Denver",
+    "logo": {
+      "path": "assets/businesses/toycrafting-logo.webp",
+      "url": "https://toycrafting.com/cdn/shop/files/lockup-rino_d5df72f5-6521-4573-89fc-2c7d162e7849.png?v=1696402353&width=600",
+      "width": 540,
+      "height": 249,
+      "source_page": "https://toycrafting.com/"
+    },
+    "photo": {
+      "url": "https://toycrafting.com/cdn/shop/files/05089770-1AC5-417F-8ED2-6CFE317339F7_1_105_c.jpg?v=1690269335&width=3200",
+      "source_page": "https://toycrafting.com/",
+      "width": 1024,
+      "height": 768,
+      "path": "assets/businesses/toycrafting-photo.webp"
+    },
+    "slug": "toycrafting"
+  },
+  {
+    "name": "LambShoppe",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.thelambshoppe.com/",
+    "email": "info@thelambshoppe.com",
+    "story": "In a neighborhood shopping district that once served a 1920s trolley line, LambShoppe gives knitters and crocheters a place to meet, learn and work on projects. Its shelves include Colorado-made and American yarns, distinctive hand-dyed fibers and kits. The shop also offers instruction and project assistance for people at different experience levels.",
+    "about": "https://www.thelambshoppe.com/about-us.htm",
+    "contact": "https://www.thelambshoppe.com/contact.htm",
+    "mkt": null,
+    "location": "3512 E. 12th Avenue, Denver",
+    "photo": {
+      "url": "https://media.rainpos.com/10837/ss_10837_4580633_3_20220703130531_20230105122313.jpg",
+      "source_page": "https://www.thelambshoppe.com/about-us.htm",
+      "width": 1000,
+      "height": 750,
+      "path": "assets/businesses/lambshoppe-photo.webp"
+    },
+    "slug": "lambshoppe"
+  },
+  {
+    "name": "Shop at MATTER",
+    "category": "Books & Games",
+    "website": "https://www.shopatmatter.com/",
+    "email": "orders@shopatmatter.com",
+    "story": "Part bookstore and part extension of a creative design studio, Shop at MATTER brings together books, stationery, games and original design objects. The Black- and woman-owned shop is run by Rick and Debra, and its activities extend to book events, letterpress printing and resources for educators. The store is a few doors from the MATTER design studio.",
+    "about": "https://morematter.com/about/",
+    "contact": "https://morematter.com/about/",
+    "mkt": null,
+    "location": "2114 Market Street, Denver",
+    "logo": {
+      "path": "assets/businesses/shop-at-matter-logo.svg",
+      "url": "https://morematter.com/wp-content/uploads/2019/03/logo-HORIZ.svg",
+      "width": 0,
+      "height": 0,
+      "source_page": "https://morematter.com/about/"
+    },
+    "slug": "shop-at-matter"
+  },
+  {
+    "name": "Matty Miller Studio",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.mattymiller.com/",
+    "email": "matty@mattymiller.com",
+    "story": "Growing up between New York and New Mexico, Matty Miller spent much of her childhood around her mother's art studio. She studied visual arts at Naropa University and went on to teach in schools, museums and community programs. Today her studio near City Park combines paintings inspired by Western landscapes and folk art with scarves, creative workshops and private lessons.",
+    "about": "https://www.mattymiller.com/pages/about",
+    "contact": "https://www.mattymiller.com/pages/contact",
+    "mkt": null,
+    "location": "2822 E. 17th Avenue, Denver",
+    "slug": "matty-miller-studio"
+  },
+  {
+    "name": "Claes Studio",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://claesstudio.com/",
+    "email": "diane@claesstudio.com",
+    "story": "Diane Claes Young encountered clay in high school and pursued ceramics while attending Virginia Tech. Later, spatial art studies at San Jose State helped shape a practice combining functional pottery with sculpture. She established Claes Studio in California and subsequently rediscovered her creative momentum through ceramics classes after moving to Colorado.",
+    "about": "https://claesstudio.com/about",
+    "contact": "https://claesstudio.com/about",
+    "mkt": null,
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/claes-studio-logo.webp",
+      "url": "https://static.showit.co/200/l3ag_h2ERZGyRiOcaSE1Zw/162546/sticker_logo.png",
+      "width": 200,
+      "height": 280,
+      "source_page": "https://claesstudio.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/claes-studio-photo.webp",
+      "url": "https://static.showit.co/1200/UvFifWj1TDq6l1TBkdRIEg/162546/dsc_0421_copy.jpg",
+      "width": 432,
+      "height": 324,
+      "source_page": "https://claesstudio.com/"
+    },
+    "slug": "claes-studio"
+  },
+  {
+    "name": "The French Flat",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.thefrenchflat.com/",
+    "email": "keri@thefrenchflat.com",
+    "story": "A painting trip to France with the Art Students League of Denver inspired mother and daughter Cathy and Keri to name their creative venture The French Flat. Its studio now brings an atelier-inspired approach to art instruction, where artists mentor students and share materials, techniques and ideas through classes and collaborative workshops.",
+    "about": "https://www.thefrenchflat.com/",
+    "contact": "https://www.thefrenchflat.com/",
+    "mkt": null,
+    "location": "2341 Alton Street, Denver",
+    "logo": {
+      "path": "assets/businesses/the-french-flat-logo.webp",
+      "url": "https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_fill,fl_lossy,h_200,w_200,f_auto,g_faces:auto,q_auto/1111492/Small_Logo_qubb84.jpg",
+      "width": 200,
+      "height": 200,
+      "source_page": "https://www.thefrenchflat.com/"
+    },
+    "slug": "the-french-flat"
+  },
+  {
+    "name": "Show of Hands",
+    "category": "Shopping & Gifts",
+    "website": "https://showofhandsdenver.com/",
+    "email": "info@showofhandsdenver.com",
+    "story": "Members of the Boulder Arts & Crafts Co-op opened Show of Hands in 1983 to introduce handmade American craft to Denver shoppers. Katie Friedland joined the shop in 2004 and became its owner in 2011. After several moves within Cherry Creek North, it settled into its Fillmore Street location in 2024, continuing to champion independent makers and creative gifts.",
+    "about": "https://showofhandsdenver.com/pages/about-us",
+    "contact": "https://showofhandsdenver.com/",
+    "mkt": null,
+    "location": "200 Fillmore Street, Suite 101, Denver",
+    "logo": {
+      "path": "assets/businesses/show-of-hands-logo.webp",
+      "url": "https://cdn.shopify.com/s/files/1/0007/1614/4692/files/SOH-Social.jpg?v=1737660010",
+      "width": 540,
+      "height": 283,
+      "source_page": "https://showofhandsdenver.com/"
+    },
+    "photo": {
+      "url": "https://cdn.shopify.com/s/files/1/0007/1614/4692/files/IMG_8290.jpg?v=1779657992",
+      "source_page": "https://showofhandsdenver.com/pages/about-us",
+      "width": 825,
+      "height": 1100,
+      "path": "assets/businesses/show-of-hands-photo.webp"
+    },
+    "slug": "show-of-hands"
+  },
+  {
+    "name": "The Hermitage Bookshop",
+    "category": "Books & Games",
+    "website": "https://www.hermitagebooks.com/",
+    "email": "books@hermitagebooks.com",
+    "story": "Founded in 1973, the Hermitage Bookshop has become a distinctive destination for readers and collectors in Cherry Creek North. Behind its recognizable gold arch, the independent bookseller specializes in used hardcovers, collectible editions, rare and antiquarian books, with both fiction and nonfiction represented in its collection.",
+    "about": "https://www.hermitagebooks.com/about.php",
+    "contact": "https://www.hermitagebooks.com/about.php",
+    "mkt": null,
+    "location": "290 Fillmore Street, Denver",
+    "photo": {
+      "path": "assets/businesses/the-hermitage-bookshop-photo.webp",
+      "url": "https://hermitagebooks.cdn.bibliopolis.com/images/upload//carousel_1_1.png?auto=webp&v=1669172364",
+      "width": 1100,
+      "height": 339,
+      "source_page": "https://www.hermitagebooks.com/"
+    },
+    "logo": {
+      "url": "https://www.hermitagebooks.com/images/logo.png",
+      "source_page": "https://www.hermitagebooks.com/about.php",
+      "width": 781,
+      "height": 283,
+      "path": "assets/businesses/the-hermitage-bookshop-logo.webp"
+    },
+    "slug": "the-hermitage-bookshop"
+  },
+  {
+    "name": "Talia's Bakery",
+    "category": "Food & Drink",
+    "website": "https://taliasbakery.com/",
+    "email": "info@taliasbakery.com",
+    "story": "Talia and Daniel started baking challah for friends and neighbors from their Capitol Hill apartment in late 2023. Their evening baking venture grew into a Denver bakery selling at local farmers markets and supplying regional coffee shops and grocers. Alongside challah, the husband-and-wife team makes babkas, muffins, cookies and other small-batch baked goods.",
+    "about": "https://taliasbakery.com/about",
+    "contact": "https://taliasbakery.com/about",
+    "mkt": null,
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/talias-bakery-logo.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/669827e1455101528a90b649/261fe951-8c87-49db-979d-c98509bf52c8/talia+bakery+final+logo+png.png",
+      "width": 540,
+      "height": 540,
+      "source_page": "https://taliasbakery.com/"
+    },
+    "photo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/669827e1455101528a90b649/1796352032964-S2Q11YEMBPNRTU9M5Z7O/image-asset.jpeg",
+      "source_page": "https://taliasbakery.com/",
+      "width": 825,
+      "height": 1100,
+      "path": "assets/businesses/talias-bakery-photo.webp"
+    },
+    "slug": "talias-bakery"
+  },
+  {
+    "name": "Mile Hi Cycles",
+    "category": "Professional Services",
+    "website": "https://milehicycles.com/",
+    "email": "info@milehicycles.com",
+    "story": "Chris Fanckboner brought his background as a downhill mountain bike racer and experienced bicycle mechanic into his own Denver bike shop. Mile Hi Cycles offers custom wheel builds, tune-ups, repairs and useful accessories, drawing on Chris's enthusiasm for cycling to help riders keep their bicycles in good working order.",
+    "about": "https://milehicycles.com/aboutus",
+    "contact": "https://milehicycles.com/aboutus",
+    "mkt": null,
+    "location": "600 S. Holly Street, Suite 109, Denver",
+    "logo": {
+      "path": "assets/businesses/mile-hi-cycles-logo.webp",
+      "url": "https://images.squarespace-cdn.com/content/63af9053ec808e1d6bab0517/0e191d62-97d7-4777-9993-51a699c32c08/Mile+Hi+Cycles.png?content-type=image%2Fpng",
+      "width": 471,
+      "height": 540,
+      "source_page": "https://milehicycles.com/"
+    },
+    "photo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/63af9053ec808e1d6bab0517/1683606190106-1Q86BSY68AR71BMXDQNE/image-asset.jpeg",
+      "source_page": "https://milehicycles.com/aboutus",
+      "width": 897,
+      "height": 1100,
+      "path": "assets/businesses/mile-hi-cycles-photo.webp"
+    },
+    "slug": "mile-hi-cycles"
+  },
+  {
+    "name": "Tulip Gifts and Cards",
+    "category": "Shopping & Gifts",
+    "website": "https://tulipgiftsandcards.com/",
+    "email": "TulipGiftsandCards@gmail.com",
+    "story": "Tulip combines a neighborhood gift shop with a showcase for Colorado artists. Its collection brings together handcrafted jewelry, pottery, glasswork, prints, accessories and home goods, and the business also connects customers with local jewelry repair. Its focus is on the people who make each piece and the customers who appreciate original gifts.",
+    "about": "https://tulipgiftsandcards.com/",
+    "contact": "https://tulipgiftsandcards.com/",
+    "mkt": null,
+    "location": "2312 S. Colorado Boulevard, Denver",
+    "logo": {
+      "path": "assets/businesses/tulip-gifts-and-cards-logo.webp",
+      "url": "https://img1.wsimg.com/isteam/ip/004b90b4-488f-47e4-bba3-dbd67dd3cd4b/2016F4D5-3F6B-408B-A631-2BE686618A59.jpeg",
+      "width": 540,
+      "height": 417,
+      "source_page": "https://tulipgiftsandcards.com/"
+    },
+    "slug": "tulip-gifts-and-cards"
+  },
+  {
+    "name": "Invincible Vinyl",
+    "category": "Shopping & Gifts",
+    "website": "https://www.invinciblevinyl.com/",
+    "email": "invinciblevinyl@gmail.com",
+    "story": "Owner Dave built Invincible Vinyl around the pleasure of discovering music. The Denver record shop buys, sells and trades vinyl across genres, with CDs and cassettes also available. Collectors can browse a wide range of titles or arrange an appraisal for a larger record collection.",
+    "about": "https://www.invinciblevinyl.com/about/",
+    "contact": "https://www.invinciblevinyl.com/contact/",
+    "mkt": null,
+    "location": "99 Kalamath Street, Denver",
+    "logo": {
+      "path": "assets/businesses/invincible-vinyl-logo.webp",
+      "url": "https://www.invinciblevinyl.com/wp-content/uploads/2025/11/invincible-vinyl-logo.jpg",
+      "width": 535,
+      "height": 540,
+      "source_page": "https://www.invinciblevinyl.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/invincible-vinyl-photo.webp",
+      "url": "https://www.invinciblevinyl.com/wp-content/uploads/2026/01/IMG_4459-scaled-e1767912177786.jpeg",
+      "width": 1100,
+      "height": 1100,
+      "source_page": "https://www.invinciblevinyl.com/"
+    },
+    "slug": "invincible-vinyl"
+  },
+  {
+    "name": "A Blue Moon Floral",
+    "category": "Home & Garden",
+    "website": "https://www.bluemoonfloral.net/",
+    "email": "bluemoonfloral02@gmail.com",
+    "story": "A family-owned flower shop on Sixth Avenue, A Blue Moon Floral serves the Denver area with fresh arrangements and gifts. Its experienced floral designers prepare both contemporary and traditional designs, tailoring arrangements to celebrations, milestones and other occasions.",
+    "about": "https://www.bluemoonfloral.net/about-us",
+    "contact": "https://www.bluemoonfloral.net/about-us",
+    "mkt": null,
+    "location": "300 E. Sixth Avenue, Denver",
+    "slug": "a-blue-moon-floral"
+  },
+  {
+    "name": "Sonder Coffee & Tea",
+    "category": "Food & Drink",
+    "website": "https://sondercoffee.co/",
+    "email": "contact@sondercoffee.co",
+    "story": "Three friends founded Sonder Coffee & Tea in Denver in 2016 and began roasting their own beans the following year. Their independent cafés bring together small-batch coffee, loose-leaf teas and pastries sourced locally. Sonder has locations at Lugano and Colorado Center, offering a welcoming place to enjoy a carefully prepared drink.",
+    "about": "https://sondercoffee.co/",
+    "contact": "https://sondercoffee.co/contact/",
+    "mkt": null,
+    "location": "9731 E. Iliff Avenue and 2000 S. Colorado Boulevard, Denver",
+    "photo": {
+      "path": "assets/businesses/sonder-coffee-tea-photo.webp",
+      "url": "https://sondercoffee.co/app/uploads/2026/11/1G1A3445-683x1024.jpg?v=1795906301",
+      "width": 683,
+      "height": 1024,
+      "source_page": "https://sondercoffee.co/"
+    },
+    "slug": "sonder-coffee-tea"
+  },
+  {
+    "name": "Lowry Alterations",
+    "category": "Professional Services",
+    "website": "https://lowryalterations.com/",
+    "email": "info@lowryalterations.com",
+    "story": "This family-run business has served Denver customers for more than two decades, including over a decade in the Lowry neighborhood. Its work ranges from fitting formalwear and everyday clothing to repairs on shoes, leather and household items, helping customers keep using the pieces they already own.",
+    "about": "https://lowryalterations.com/",
+    "contact": "https://lowryalterations.com/",
+    "mkt": null,
+    "location": "200 Quebec Street, Building 300, Unit 107, Denver",
+    "logo": {
+      "path": "assets/businesses/lowry-alterations-logo.webp",
+      "url": "https://lowryalterations.com/wp-content/uploads/2015/06/Lowry-alterations-logo-dark.png",
+      "width": 328,
+      "height": 62,
+      "source_page": "https://lowryalterations.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/lowry-alterations-photo.webp",
+      "url": "https://lowryalterations.com/wp-content/uploads/2015/06/Slide1-v2.jpg",
+      "width": 1100,
+      "height": 401,
+      "source_page": "https://lowryalterations.com/"
+    },
+    "slug": "lowry-alterations"
+  },
+  {
+    "name": "99's Tailoring & Alterations",
+    "category": "Professional Services",
+    "website": "https://www.99standa.com/",
+    "email": "contact@99standa.com",
+    "story": "After more than twenty years developing professional tailoring skills, the owner opened an independent Denver shop in 2023. The business handles everyday hems, restoration of vintage clothing, bridal alterations and other fitting work, emphasizing careful garment construction and honest guidance.",
+    "about": "https://www.99standa.com/about/",
+    "contact": "https://www.99standa.com/about/",
+    "mkt": null,
+    "location": "1582 S. Parker Road, Suite 304, Denver",
+    "photo": {
+      "url": "https://99standa.com/img/ali-fitting.jpg?v=6929d4a6",
+      "source_page": "https://99standa.com/about/",
+      "width": 640,
+      "height": 760,
+      "path": "assets/businesses/99s-tailoring-alterations-photo.webp"
+    },
+    "slug": "99s-tailoring-alterations"
+  },
+  {
+    "name": "The Tailor's Studio",
+    "category": "Professional Services",
+    "website": "https://www.thetailorsstudio.com/",
+    "email": "hello@thetailorsstudio.com",
+    "story": "Nila Babaeva and Sophay Than bring a combined background of more than 43 years in tailoring, including work at Nordstrom. They continue the tradition of a Denver tailoring studio that has served the community for over 35 years, offering garment fitting, formalwear alterations, embroidery, repairs and shoe services.",
+    "about": "https://www.thetailorsstudio.com/",
+    "contact": "https://www.thetailorsstudio.com/",
+    "mkt": null,
+    "location": "3333 S. Tamarac Drive, Unit Q, Denver",
+    "logo": {
+      "path": "assets/businesses/the-tailors-studio-logo.webp",
+      "url": "https://www.thetailorsstudio.com/gallery/logo2.jpg?ts=1797192653",
+      "width": 540,
+      "height": 321,
+      "source_page": "https://www.thetailorsstudio.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/the-tailors-studio-photo.webp",
+      "url": "https://www.thetailorsstudio.com/gallery_gen/9e9bc04f6d99c9449fdde6997c3097dd_fit.jpg",
+      "width": 1100,
+      "height": 578,
+      "source_page": "https://www.thetailorsstudio.com/"
+    },
+    "slug": "the-tailors-studio"
+  },
+  {
+    "name": "Middle State Coffee",
+    "category": "Food & Drink",
+    "website": "https://www.middlestatecoffee.com/",
+    "email": "info@middlestatecoffee.com",
+    "story": "The Middle State Coffee team shares an enthusiasm for discovering interesting coffees and preserving the characteristics of the farms and growers behind them. Its Denver roastery and café in the Baker neighborhood and smaller Highlands café serve specialty coffee alongside local baked goods and food. The roaster also works with wholesale partners and offers coffee education.",
+    "about": "https://www.middlestatecoffee.com/about",
+    "contact": "https://www.middlestatecoffee.com/contact",
+    "mkt": null,
+    "location": "212 N. Santa Fe Drive and 2622 W. 32nd Avenue, Denver",
+    "photo": {
+      "path": "assets/businesses/middle-state-coffee-photo.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/582bdd2a5016e168ebdb99cd/d9ab7c95-1a42-472d-84b0-31e30b73eaeb/Screenshot+2026-07-28+at+2.42.36%E2%80%AFPM.png",
+      "width": 1100,
+      "height": 729,
+      "source_page": "https://www.middlestatecoffee.com/"
+    },
+    "slug": "middle-state-coffee"
   }
 ]
